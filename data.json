@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 10:48 KST",
+  "updated": "2026-12-07 20:18 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -1365,7 +1365,7 @@
       "dev_complete": "2026. 11. 18",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 7",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1220244625961627",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
     },
@@ -1688,7 +1688,7 @@
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 7",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1220776630558820",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
     },
@@ -2084,12 +2084,12 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 3",
-      "dev_complete": "",
+      "dev_complete": "2026. 12. 7",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1220941202352412",
-      "sprint": "12월 1주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
     },
     {
       "name": "[분석/개선] DOT 오타 개선",
@@ -2103,7 +2103,7 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 7",
-      "dev_complete": "",
+      "dev_complete": "2026. 12. 7",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
@@ -2298,6 +2298,63 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221216048916513",
+      "sprint": "12월 2주차 스프린트"
+    },
+    {
+      "name": "[기획] 차량 탑승 푸시 - Android 블루투스 권한으로 발송 대상 확대",
+      "owner": "Jey",
+      "created": "2026. 12. 7",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044103532",
+      "sprint": "12월 2주차 스프린트"
+    },
+    {
+      "name": "[기획] 차량 탑승 푸시 - 주행거리 트래커 사용자 대상 발송 및 반응 확인",
+      "owner": "Jey",
+      "created": "2026. 12. 7",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044111276",
+      "sprint": "12월 2주차 스프린트"
+    },
+    {
+      "name": "[주행거리 푸시] 이미 입력한 유저에게 알림이 나가는 타겟 조건 수정 (WEEKLY_DISTANCE_UPDATE)",
+      "owner": "Ken",
+      "created": "2026. 12. 6",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "2026. 12. 7",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221217900580369",
       "sprint": "12월 2주차 스프린트"
     }
   ]
