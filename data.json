@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 20:18 KST",
+  "updated": "2026-12-08 10:47 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -1628,7 +1628,7 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 4",
-      "dev_complete": "",
+      "dev_complete": "2026. 12. 8",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
@@ -1954,7 +1954,7 @@
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 7",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221039509127431",
       "sprint": "12월 1주차 스프린트"
     },
@@ -2049,7 +2049,7 @@
       "dev_complete": "2026. 12. 2",
       "qa_start": "2026. 12. 4",
       "qa_complete": "2026. 12. 4",
-      "done": "",
+      "done": "2026. 12. 8",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221039161560573",
       "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
     },
@@ -2106,7 +2106,7 @@
       "dev_complete": "2026. 12. 7",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 8",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221113501567059",
       "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
     },
@@ -2355,6 +2355,25 @@
       "qa_complete": "",
       "done": "2026. 12. 7",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221217900580369",
+      "sprint": "12월 2주차 스프린트"
+    },
+    {
+      "name": "[개선] 자비스 홈 B - 기록유저 관리내역 인지시키기",
+      "owner": "Dacia",
+      "created": "2026. 12. 7",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221221038370730",
       "sprint": "12월 2주차 스프린트"
     }
   ]
