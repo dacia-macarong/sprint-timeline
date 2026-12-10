@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 21:35 KST",
+  "updated": "2026-12-10 13:01 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2254,7 +2254,7 @@
       "dev_review_end": "",
       "guide_start": "",
       "guide": "",
-      "dev_start": "",
+      "dev_start": "2026. 12. 8",
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
@@ -2406,7 +2406,7 @@
       "dev_review_end": "",
       "guide_start": "",
       "guide": "",
-      "dev_start": "",
+      "dev_start": "2026. 12. 9",
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
@@ -2426,10 +2426,10 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 8",
-      "dev_complete": "",
+      "dev_complete": "2026. 12. 10",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 10",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221216136306060",
       "sprint": "12월 2주차 스프린트"
     },
@@ -2522,7 +2522,7 @@
       "guide": "",
       "dev_start": "2026. 12. 9",
       "dev_complete": "2026. 12. 9",
-      "qa_start": "",
+      "qa_start": "2026. 12. 10",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221304182966313",
@@ -2545,6 +2545,25 @@
       "qa_complete": "2026. 12. 9",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221304327850678",
+      "sprint": "12월 2주차 스프린트"
+    },
+    {
+      "name": "[기획] 마이클 - 무료 서비스 방문도 「이전 방문 정비소」로 인정",
+      "owner": "Cecily",
+      "created": "2026. 12. 9",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221310131952073",
       "sprint": "12월 2주차 스프린트"
     }
   ]
