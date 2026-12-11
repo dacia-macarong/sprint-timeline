@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 05:43 KST",
+  "updated": "2026-12-11 10:26 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -1555,7 +1555,7 @@
       "dev_complete": "2026. 12. 4",
       "qa_start": "2026. 12. 4",
       "qa_complete": "2026. 12. 9",
-      "done": "",
+      "done": "2026. 12. 11",
       "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1220458742364035",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
     },
@@ -1631,7 +1631,7 @@
       "dev_complete": "2026. 12. 8",
       "qa_start": "2026. 12. 8",
       "qa_complete": "2026. 12. 9",
-      "done": "",
+      "done": "2026. 12. 10",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1220551501541629",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
     },
@@ -2144,7 +2144,7 @@
       "dev_complete": "2026. 12. 8",
       "qa_start": "2026. 12. 8",
       "qa_complete": "2026. 12. 9",
-      "done": "",
+      "done": "2026. 12. 10",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221115008550453",
       "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
     },
@@ -2583,6 +2583,25 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221360697830808",
+      "sprint": "12월 2주차 스프린트"
+    },
+    {
+      "name": "[기획] 파트너스 - 사장님 의견함",
+      "owner": "Cecily",
+      "created": "2026. 12. 10",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221360848668918",
       "sprint": "12월 2주차 스프린트"
     }
   ]
