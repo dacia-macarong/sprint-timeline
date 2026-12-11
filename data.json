@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 11:25 KST",
+  "updated": "2026-12-11 11:27 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2603,6 +2603,44 @@
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221360848668918",
       "sprint": "12월 2주차 스프린트"
+    },
+    {
+      "name": "[기획/마이클] 마이클 무료 서비스 상품",
+      "owner": "Cecily",
+      "created": "",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1220726162912441",
+      "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
+    },
+    {
+      "name": "[기획/파트너스] 마이클 무료 서비스 상품",
+      "owner": "Cecily",
+      "created": "",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1220726371431277",
+      "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
     }
   ]
 }
