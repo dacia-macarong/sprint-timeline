@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 11:32 KST",
+  "updated": "2026-12-11 11:34 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -1538,25 +1538,6 @@
       "qa_complete": "2026. 12. 3",
       "done": "2026. 12. 8",
       "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1220287190613975",
-      "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
-    },
-    {
-      "name": "[기획] 마이클 무료 서비스 상품",
-      "owner": "Cecily",
-      "created": "2026. 11. 12",
-      "planning": "2026. 11. 20",
-      "design_start": "",
-      "design_draft": "",
-      "dev_review_start": "",
-      "dev_review_end": "",
-      "guide_start": "",
-      "guide": "",
-      "dev_start": "2026. 11. 30",
-      "dev_complete": "2026. 12. 4",
-      "qa_start": "2026. 12. 4",
-      "qa_complete": "2026. 12. 9",
-      "done": "2026. 12. 11",
-      "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1220458742364035",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
     },
     {
