@@ -186,7 +186,7 @@
       <div class="criteria-title">일수 계산 기준</div>
       <div class="criteria-row"><span>📅</span><span><b style="color:#c9d1d9">영업일</b> 기준 (주말 제외) · 시작일·완료일 모두 포함</span></div>
       <div class="criteria-row"><span>🟦</span><span><b style="color:#c9d1d9">작업</b> = 디자인+개발 단계 기간의 합 (단계 사이 공백 제외, 겹치는 구간은 1회만)</span></div>
-      <div class="criteria-row"><span>🟧</span><span><b style="color:#c9d1d9">총</b> = 디자인 시안 시작 ~ QA 완료를 통으로 (대기 포함)</span></div>
+      <div class="criteria-row"><span>🟧</span><span><b style="color:#c9d1d9">총</b> = 막대 시작일 ~ 배포 완료를 통으로 (단계 사이 빈 기간 포함)</span></div>
       <div class="criteria-row"><span>⬜</span><span>시작일 미입력 시 <b style="color:#c9d1d9">직전 단계 완료일 다음 영업일</b>로 자동 계산</span></div>
       <div class="criteria-row"><div class="criteria-hatch"></div><span><b style="color:#c9d1d9">사선 해칭</b> = 타 태스크 우선 처리로 인한 중단 구간 (작업 일수에서만 제외)</span></div>
     </div>
@@ -439,14 +439,14 @@ const WORK_PHASES = ['design_draft', 'dev_review', 'design_guide', 'dev'];
 
 // ── 태스크 일수 산출 ──────────────────────────────────────────
 //  실 작업 = 디자인+개발 단계 기간의 합 (단계 사이 공백 제외, 겹치는 구간은 1회만)
-//  총 기간 = 디자인 시안 시작 ~ QA 완료를 통으로 (대기 포함)
+//  총 기간 = 막대 시작일 ~ 배포 완료를 통으로 (단계 사이 빈 기간 포함)
 function calcTaskDays(segments, dates, taskName) {
   const workSegs  = segments.filter(s => WORK_PHASES.includes(s.phase));
   const workDays  = calcActiveDays(workSegs, taskName);
-  const leadStart = workSegs.length
-    ? workSegs.reduce((m, s) => s.start < m ? s.start : m, workSegs[0].start)
+  const leadStart = segments.length
+    ? segments.reduce((m, s) => s.start < m ? s.start : m, segments[0].start)
     : dates.created;
-  const leadEnd   = dates.qa_complete || dates.dev_complete || dates.done;
+  const leadEnd   = dates.done || dates.qa_complete || dates.dev_complete;
   const leadDays  = workingDays(leadStart, leadEnd);
   return { workSegs, workDays, leadDays };
 }
