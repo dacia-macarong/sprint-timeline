@@ -936,9 +936,22 @@ function isOpsTask(dates) {
   return workingDays(dates.dev_start || dates.dev_complete, dates.dev_complete) <= OPS_DEV_DAYS;
 }
 
+// 제목 머리말 순서: [기획…] → [개선] 등 → [iOS]·[백엔드] 같은 플랫폼 태스크
+const PLATFORM_PREFIX = /^\s*\[(iOS|Android|AOS|안드로이드|백엔드|서버|WEB|Web|웹)(?=[\/\]\s])/i;
+function titleTier(task) {
+  if (/^\s*\[기획/.test(task.name || '')) return 0;
+  if (PLATFORM_PREFIX.test(task.name || '')) return 2;
+  return 1;
+}
+
 function sortShipped(list) {
-  list.forEach(r => { r.ops = isOpsTask(getSegments(r.task).dates); });
-  list.sort((a, b) => (a.ops - b.ops) || (a.at - b.at));
+  list.forEach(r => { r.tier = titleTier(r.task); r.ops = isOpsTask(getSegments(r.task).dates); });
+  list.sort((a, b) => (a.tier - b.tier) || (a.ops - b.ops) || (a.at - b.at));
+}
+
+function sortActive(list) {
+  list.forEach(r => { r.tier = titleTier(r.task); });
+  list.sort((a, b) => (a.tier - b.tier) || (b.at - a.at));
 }
 
 function buildWeekRows(tasks, win) {
@@ -957,7 +970,7 @@ function buildWeekRows(tasks, win) {
     if (last && last >= staleFrom) active.push({ task, at: last });
   });
   sortShipped(shipped);
-  active.sort((a, b) => b.at - a.at);
+  sortActive(active);
   return {
     rows: [
       { section: `🚀 배포 완료 · ${shipped.length}` }, ...shipped.map(r => r.task),
@@ -997,7 +1010,7 @@ function buildSprintRows(tasks, sprint) {
     else active.push({ task, at: lastActivity(dates, new Date(8640000000000000)) || 0 });
   });
   sortShipped(shipped);
-  active.sort((a, b) => b.at - a.at);
+  sortActive(active);
   return {
     rows: [
       { section: `🚀 배포 완료 · ${shipped.length}` }, ...shipped.map(r => r.task),
