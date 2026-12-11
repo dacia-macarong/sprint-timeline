@@ -471,7 +471,7 @@ function assignLanes(segs) {
 }
 
 // ── 렌더링 ────────────────────────────────────────────────────
-const LABEL_W  = 280;
+const LABEL_W  = window.innerWidth < 768 ? 280 : 460;  // 태스크명이 길어 데스크톱은 넓게
 const ROW_H    = 50;
 const BAR_H    = 22;
 const HEADER_H = 54;
@@ -928,6 +928,19 @@ function lastActivity(dates, until) {
     .reduce((m, d) => (!m || d > m ? d : m), null);
 }
 
+// 운영성 = 디자인 없이 개발이 2영업일 이하(개발 기록 없음 포함). 배포 완료 구역에서 아래로 보낸다.
+const OPS_DEV_DAYS = 2;
+function isOpsTask(dates) {
+  if (dates.design_draft || dates.guide) return false;
+  if (!dates.dev_complete) return true;
+  return workingDays(dates.dev_start || dates.dev_complete, dates.dev_complete) <= OPS_DEV_DAYS;
+}
+
+function sortShipped(list) {
+  list.forEach(r => { r.ops = isOpsTask(getSegments(r.task).dates); });
+  list.sort((a, b) => (a.ops - b.ops) || (a.at - b.at));
+}
+
 function buildWeekRows(tasks, win) {
   const staleFrom = new Date(win.end);
   staleFrom.setDate(win.end.getDate() - ACTIVE_WINDOW_DAYS);
@@ -943,7 +956,7 @@ function buildWeekRows(tasks, win) {
     const last = lastActivity(dates, win.end);
     if (last && last >= staleFrom) active.push({ task, at: last });
   });
-  shipped.sort((a, b) => a.at - b.at);
+  sortShipped(shipped);
   active.sort((a, b) => b.at - a.at);
   return {
     rows: [
@@ -983,7 +996,7 @@ function buildSprintRows(tasks, sprint) {
     if (dates.done) shipped.push({ task, at: dates.done });
     else active.push({ task, at: lastActivity(dates, new Date(8640000000000000)) || 0 });
   });
-  shipped.sort((a, b) => a.at - b.at);
+  sortShipped(shipped);
   active.sort((a, b) => b.at - a.at);
   return {
     rows: [
