@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 10:42 KST",
+  "updated": "2026-12-15 02:11 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -1630,7 +1630,7 @@
       "dev_start": "2026. 12. 10",
       "dev_complete": "2026. 12. 10",
       "qa_start": "2026. 12. 10",
-      "qa_complete": "",
+      "qa_complete": "2026. 12. 14",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1220592088817244",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
@@ -2258,7 +2258,7 @@
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 14",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221222530615273",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2559,7 +2559,7 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 14",
-      "dev_complete": "",
+      "dev_complete": "2026. 12. 14",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
@@ -2659,7 +2659,7 @@
       "qa_complete": "",
       "done": "2026. 12. 11",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221305128434624",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[기획] 타이어 정보 획득 현황 파악",
@@ -2716,6 +2716,63 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221446379539661",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[개선] iOS 푸시동의 풀페이지 -> 바텀시트로 변경하기",
+      "owner": "Choyi",
+      "created": "2026. 12. 11",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1221397564695534",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[기획] IMC 프로모션 페이지 개편",
+      "owner": "Dacia",
+      "created": "2026. 12. 14",
+      "planning": "2026. 12. 14",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "2026. 12. 14",
+      "guide": "2026. 12. 15",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1200232218270049/task/1221471592492553",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[개선] iOS 위치, 알림 권한 Skip버튼 A/B 설정",
+      "owner": "Choyi",
+      "created": "2026. 12. 14",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1221469010752260",
       "sprint": "12월 3주차 스프린트"
     }
   ]
