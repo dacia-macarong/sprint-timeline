@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13 18:01 KST",
+  "updated": "2026-12-14 10:42 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -1633,7 +1633,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1220592088817244",
-      "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
+      "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[WEB/신규] 웹예약 지도 진입(Plan B) — 지도에서 정비소 먼저 고르고 차량은 나중에 받는다",
@@ -1686,11 +1686,11 @@
       "guide": "2026. 12. 9",
       "dev_start": "2026. 12. 9",
       "dev_complete": "2026. 12. 9",
-      "qa_start": "",
+      "qa_start": "2026. 12. 14",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1220594131979797",
-      "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트"
+      "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[개선] 집중점검 점검 불가 항목 및 차종 노출 개선",
@@ -1975,7 +1975,7 @@
       "qa_complete": "2026. 12. 9",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1218349377836109",
-      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[확대] 리드타임, 점유시간 업체 확대",
@@ -1994,7 +1994,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221038925926974",
-      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[QA요청] 이미지 판별 기능의 gpt 모델 변경 이미지 인식 품질 테스트",
@@ -2038,20 +2038,20 @@
       "name": "[기획] 세차 라인업 확대 POC",
       "owner": "Ken",
       "created": "2026. 12. 2",
-      "planning": "",
+      "planning": "2026. 12. 14",
       "design_start": "2026. 12. 10",
       "design_draft": "2026. 12. 11",
       "dev_review_start": "",
       "dev_review_end": "",
       "guide_start": "",
       "guide": "",
-      "dev_start": "",
+      "dev_start": "2026. 12. 14",
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221079183917708",
-      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[백엔드/요청] 경정비 추가 참여 신청 카드 - 일본차 엔진오일 추가",
@@ -2108,7 +2108,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221114311681230",
-      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[개선] 홈 이미지 배너 영역 개선",
@@ -2171,7 +2171,7 @@
       "name": "[기획] 차량 관리 유저 퍼널",
       "owner": "Dacia",
       "created": "2026. 12. 4",
-      "planning": "",
+      "planning": "2026. 12. 14",
       "design_start": "2026. 12. 9",
       "design_draft": "2026. 12. 14",
       "dev_review_start": "",
@@ -2184,7 +2184,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221151998283298",
-      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[앱/오류] 마이데이터 주유기록 부분주유 미동작",
@@ -2228,7 +2228,7 @@
       "name": "[기획] 타이어 사장님 레버리지",
       "owner": "Harry",
       "created": "2026. 12. 7",
-      "planning": "",
+      "planning": "2026. 12. 14",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2236,18 +2236,18 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 8",
-      "dev_complete": "",
-      "qa_start": "",
+      "dev_complete": "2026. 12. 14",
+      "qa_start": "2026. 12. 14",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221215962341629",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[기획] 다음 교체시기km 입력 파트너 설문조사",
       "owner": "Cecily",
       "created": "2026. 12. 7",
-      "planning": "",
+      "planning": "2026. 12. 14",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2260,13 +2260,13 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221222530615273",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[기획] 엠버서더를 위한 고객 리서치",
       "owner": "Sean.kang",
       "created": "2026. 12. 7",
-      "planning": "",
+      "planning": "2026. 12. 14",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2277,7 +2277,7 @@
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 14",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221216048916513",
       "sprint": "12월 2주차 스프린트"
     },
@@ -2298,13 +2298,13 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044103532",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[기획] 차량 탑승 푸시 - 주행거리 트래커 사용자 대상 발송 및 반응 확인",
       "owner": "Jey",
       "created": "2026. 12. 7",
-      "planning": "",
+      "planning": "2026. 12. 14",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2317,7 +2317,7 @@
       "qa_complete": "2026. 12. 9",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044111276",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[주행거리 푸시] 이미 입력한 유저에게 알림이 나가는 타겟 조건 수정 (WEEKLY_DISTANCE_UPDATE)",
@@ -2355,7 +2355,7 @@
       "qa_complete": "2026. 12. 10",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221221038370730",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[타이어] 사장님으로 부터 받은 정보 마이그레이션",
@@ -2372,9 +2372,9 @@
       "dev_complete": "2026. 12. 8",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 14",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221222536814677",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[타이어] 현 모델 기반 추천 로직 만들기",
@@ -2393,7 +2393,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221222536814682",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[백엔드/개선] 교체 시기 - 정비리포트 점검 결과 Schedule 반영 누락",
@@ -2469,7 +2469,7 @@
       "qa_complete": "2026. 12. 10",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221271717868344",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[백엔드/개선] 주행거리 연동 할일 노출 기준 수정",
@@ -2507,7 +2507,7 @@
       "qa_complete": "2026. 12. 10",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221304182966313",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[이벤트] 자비스 홈 B 이벤트 추가",
@@ -2526,7 +2526,7 @@
       "qa_complete": "2026. 12. 9",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221304327850678",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[기획] 마이클 - 무료 서비스 방문도 「이전 방문 정비소」로 인정",
@@ -2551,20 +2551,20 @@
       "name": "[백엔드/개선] 자비스 홈 B - 관리내역에 사고기록도 노출",
       "owner": "Dacia",
       "created": "2026. 12. 10",
-      "planning": "",
+      "planning": "2026. 12. 14",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
       "dev_review_end": "",
       "guide_start": "",
       "guide": "",
-      "dev_start": "",
+      "dev_start": "2026. 12. 14",
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221360697830808",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[기획] 파트너스 - 사장님 의견함",
@@ -2583,7 +2583,7 @@
       "qa_complete": "",
       "done": "2026. 12. 11",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221360848668918",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
     {
       "name": "[기획/마이클] 마이클 무료 서비스 상품",
@@ -2678,7 +2678,45 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221423928101417",
-      "sprint": "12월 2주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
+    },
+    {
+      "name": "[개선] 무료서비스 상품 - 노출 확대",
+      "owner": "Cecily",
+      "created": "2026. 12. 14",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221446379539654",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[기획] 파트너스 시점 추가",
+      "owner": "Cecily",
+      "created": "2026. 12. 14",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221446379539661",
+      "sprint": "12월 3주차 스프린트"
     }
   ]
 }
