@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 15:56 KST",
+  "updated": "2026-12-17 02:52 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2751,8 +2751,8 @@
       "dev_start": "2026. 12. 15",
       "dev_complete": "",
       "qa_start": "2026. 12. 15",
-      "qa_complete": "",
-      "done": "",
+      "qa_complete": "2026. 12. 16",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1200232218270049/task/1221471592492553",
       "sprint": "12월 3주차 스프린트"
     },
@@ -2883,7 +2883,7 @@
       "guide": "",
       "dev_start": "2026. 12. 15",
       "dev_complete": "2026. 12. 15",
-      "qa_start": "",
+      "qa_start": "2026. 12. 16",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221512641498313",
@@ -2912,7 +2912,7 @@
       "name": "[개선] 집중점검 상품 퍼널 전환율 개선",
       "owner": "Cecily",
       "created": "2026. 12. 15",
-      "planning": "",
+      "planning": "2026. 12. 16",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2963,6 +2963,44 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221236490020717",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[백엔드/개발] IMC 프로모션 페이지 개편 - 앱 내 노출 소재 변경",
+      "owner": "Mike.son",
+      "created": "2026. 12. 14",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221473632895800",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[MAKERS] 올해 가기 전 할일",
+      "owner": "Dacia",
+      "created": "2026. 12. 16",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1210539037272294/task/1221551457827455",
       "sprint": "12월 3주차 스프린트"
     }
   ]
