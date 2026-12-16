@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15 22:49 KST",
+  "updated": "2026-12-16 15:56 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -1574,7 +1574,7 @@
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1219963198386700",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트"
     },
@@ -1631,7 +1631,7 @@
       "dev_complete": "2026. 12. 10",
       "qa_start": "2026. 12. 10",
       "qa_complete": "2026. 12. 14",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1220592088817244",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -1687,7 +1687,7 @@
       "dev_start": "2026. 12. 9",
       "dev_complete": "2026. 12. 9",
       "qa_start": "2026. 12. 14",
-      "qa_complete": "",
+      "qa_complete": "2026. 12. 16",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1220594131979797",
       "sprint": "11월 4주차 스프린트, 12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
@@ -1973,7 +1973,7 @@
       "dev_complete": "2026. 12. 9",
       "qa_start": "2026. 12. 9",
       "qa_complete": "2026. 12. 9",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1218349377836109",
       "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2106,7 +2106,7 @@
       "dev_complete": "2026. 12. 15",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221114311681230",
       "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2315,7 +2315,7 @@
       "dev_complete": "2026. 12. 9",
       "qa_start": "",
       "qa_complete": "2026. 12. 9",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044111276",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2353,7 +2353,7 @@
       "dev_complete": "2026. 12. 9",
       "qa_start": "2026. 12. 9",
       "qa_complete": "2026. 12. 10",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221221038370730",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2385,8 +2385,8 @@
       "design_draft": "2026. 12. 14",
       "dev_review_start": "",
       "dev_review_end": "",
-      "guide_start": "",
-      "guide": "",
+      "guide_start": "2026. 12. 16",
+      "guide": "2026. 12. 16",
       "dev_start": "2026. 12. 9",
       "dev_complete": "2026. 12. 11",
       "qa_start": "",
@@ -2467,7 +2467,7 @@
       "dev_complete": "2026. 12. 9",
       "qa_start": "",
       "qa_complete": "2026. 12. 10",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221271717868344",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2505,7 +2505,7 @@
       "dev_complete": "2026. 12. 9",
       "qa_start": "2026. 12. 10",
       "qa_complete": "2026. 12. 10",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221304182966313",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2524,7 +2524,7 @@
       "dev_complete": "2026. 12. 9",
       "qa_start": "2026. 12. 9",
       "qa_complete": "2026. 12. 9",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221304327850678",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2676,7 +2676,7 @@
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 16",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221423928101417",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2770,7 +2770,7 @@
       "dev_start": "2026. 12. 15",
       "dev_complete": "2026. 12. 15",
       "qa_start": "",
-      "qa_complete": "",
+      "qa_complete": "2026. 12. 16",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1221469010752260",
       "sprint": "12월 3주차 스프린트"
@@ -2855,15 +2855,15 @@
       "name": "[개선/Android]  브레이크 패드 잔량 입력 탭 선택 지원 (iOS와 동일하게 탭·스크롤 둘 다)",
       "owner": "Cecily",
       "created": "2026. 12. 15",
-      "planning": "",
+      "planning": "2026. 12. 16",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
       "dev_review_end": "",
       "guide_start": "",
       "guide": "",
-      "dev_start": "",
-      "dev_complete": "",
+      "dev_start": "2026. 12. 16",
+      "dev_complete": "2026. 12. 16",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
@@ -2874,7 +2874,7 @@
       "name": "[개선] 집중점검 - 다음 교체 km 입력 최대값 10만 → 25만km",
       "owner": "Cecily",
       "created": "2026. 12. 15",
-      "planning": "",
+      "planning": "2026. 12. 16",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2925,6 +2925,44 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221469113637799",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[MAKERS] 2027 내 차 신년 운세",
+      "owner": "Ken",
+      "created": "2026. 12. 16",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1210539037272294/task/1221546361608366",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[세팅] 경정비 추가 참여 신청 카드 추가",
+      "owner": "Mike.son",
+      "created": "2026. 12. 7",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221236490020717",
       "sprint": "12월 3주차 스프린트"
     }
   ]
