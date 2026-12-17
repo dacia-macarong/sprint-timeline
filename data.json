@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 14:37 KST",
+  "updated": "2026-12-17 21:48 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2864,8 +2864,8 @@
       "guide": "",
       "dev_start": "2026. 12. 16",
       "dev_complete": "2026. 12. 16",
-      "qa_start": "",
-      "qa_complete": "",
+      "qa_start": "2026. 12. 17",
+      "qa_complete": "2026. 12. 17",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221512316850458",
       "sprint": "12월 3주차 스프린트"
@@ -2884,7 +2884,7 @@
       "dev_start": "2026. 12. 15",
       "dev_complete": "2026. 12. 15",
       "qa_start": "2026. 12. 16",
-      "qa_complete": "",
+      "qa_complete": "2026. 12. 17",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221512641498313",
       "sprint": "12월 3주차 스프린트"
@@ -3001,6 +3001,25 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1210539037272294/task/1221551457827455",
+      "sprint": "12월 3주차 스프린트"
+    },
+    {
+      "name": "[백엔드/운영] 경정비 추가 상품 영역 - 최정예 파트너 제거",
+      "owner": "Mike.son",
+      "created": "2026. 12. 17",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221601743268361",
       "sprint": "12월 3주차 스프린트"
     }
   ]
