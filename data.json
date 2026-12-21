@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 17:43 KST",
+  "updated": "2026-12-22 03:49 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2294,7 +2294,7 @@
       "guide": "",
       "dev_start": "2026. 12. 18",
       "dev_complete": "2026. 12. 21",
-      "qa_start": "",
+      "qa_start": "2026. 12. 21",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044103532",
@@ -3046,12 +3046,12 @@
       "owner": "Cecily",
       "created": "2026. 12. 18",
       "planning": "2026. 12. 18",
-      "design_start": "",
-      "design_draft": "",
+      "design_start": "2026. 12. 25",
+      "design_draft": "2026. 12. 28",
       "dev_review_start": "",
       "dev_review_end": "",
-      "guide_start": "",
-      "guide": "",
+      "guide_start": "2026. 12. 22",
+      "guide": "2026. 12. 22",
       "dev_start": "",
       "dev_complete": "",
       "qa_start": "",
