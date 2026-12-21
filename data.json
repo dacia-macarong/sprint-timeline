@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 07:13 KST",
+  "updated": "2026-12-21 10:57 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -1994,7 +1994,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221038925926974",
-      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[QA요청] 이미지 판별 기능의 gpt 모델 변경 이미지 인식 품질 테스트",
@@ -2046,10 +2046,10 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 14",
-      "dev_complete": "",
+      "dev_complete": "2026. 12. 21",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 21",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221079183917708",
       "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
     },
@@ -2178,13 +2178,13 @@
       "dev_review_end": "",
       "guide_start": "2026. 12. 15",
       "guide": "2026. 12. 17",
-      "dev_start": "",
+      "dev_start": "2026. 12. 21",
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221151998283298",
-      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[앱/오류] 마이데이터 주유기록 부분주유 미동작",
@@ -2241,7 +2241,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221215962341629",
-      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[기획] 다음 교체시기km 입력 파트너 설문조사",
@@ -2293,12 +2293,12 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 18",
-      "dev_complete": "",
+      "dev_complete": "2026. 12. 21",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044103532",
-      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[기획] 차량 탑승 푸시 - 주행거리 트래커 사용자 대상 발송 및 반응 확인",
@@ -2393,7 +2393,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221222536814682",
-      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[백엔드/개선] 교체 시기 - 정비리포트 점검 결과 Schedule 반영 누락",
@@ -2697,7 +2697,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221446379539654",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[기획] 파트너스 시점 추가",
@@ -2716,7 +2716,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221446379539661",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[개선] iOS 푸시동의 풀페이지 -> 바텀시트로 변경하기",
@@ -2792,7 +2792,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221471651208789",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[정리] 인증정비소 정리",
@@ -2811,7 +2811,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221119756242094",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[회고] 앰배서더 프로젝트",
@@ -2849,7 +2849,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221469044780298",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[개선/Android]  브레이크 패드 잔량 입력 탭 선택 지원 (iOS와 동일하게 탭·스크롤 둘 다)",
@@ -2868,7 +2868,7 @@
       "qa_complete": "2026. 12. 17",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221512316850458",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[개선] 집중점검 - 다음 교체 km 입력 최대값 10만 → 25만km",
@@ -2887,7 +2887,7 @@
       "qa_complete": "2026. 12. 17",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221512641498313",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[개선] 집중점검 교체 시기에서 점검 시기로 문구 변경",
@@ -2906,7 +2906,7 @@
       "qa_complete": "2026. 12. 18",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221471631600286",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[개선] 집중점검 상품 퍼널 전환율 개선",
@@ -2950,7 +2950,7 @@
       "name": "[세팅] 경정비 추가 참여 신청 카드 추가",
       "owner": "Mike.son",
       "created": "2026. 12. 7",
-      "planning": "",
+      "planning": "2026. 12. 21",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2958,10 +2958,10 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 16",
-      "dev_complete": "",
+      "dev_complete": "2026. 12. 21",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 21",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221236490020717",
       "sprint": "12월 3주차 스프린트"
     },
@@ -2969,7 +2969,7 @@
       "name": "[백엔드/개발] IMC 프로모션 페이지 개편 - 앱 내 노출 소재 변경",
       "owner": "Mike.son",
       "created": "2026. 12. 14",
-      "planning": "",
+      "planning": "2026. 12. 21",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2978,11 +2978,11 @@
       "guide": "",
       "dev_start": "2026. 12. 18",
       "dev_complete": "2026. 12. 18",
-      "qa_start": "",
+      "qa_start": "2026. 12. 21",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221473632895800",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[MAKERS] 올해 가기 전 할일",
@@ -3001,32 +3001,32 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1210539037272294/task/1221551457827455",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[백엔드/운영] 경정비 추가 상품 영역 - 최정예 파트너 제거",
       "owner": "Mike.son",
       "created": "2026. 12. 17",
-      "planning": "",
+      "planning": "2026. 12. 21",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
       "dev_review_end": "",
       "guide_start": "",
       "guide": "",
-      "dev_start": "",
-      "dev_complete": "",
+      "dev_start": "2026. 12. 21",
+      "dev_complete": "2026. 12. 21",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221601743268361",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[개선/iOS] 파트너스 - 점검 - 타이어 - DOT 4자리로 제한",
       "owner": "Choyi",
       "created": "2026. 12. 18",
-      "planning": "",
+      "planning": "2026. 12. 21",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -3039,7 +3039,7 @@
       "qa_complete": "2026. 12. 18",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1221644098003915",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
     {
       "name": "[기획] 교체필요 리포트 항목별 쿠폰 자동 발급",
@@ -3058,7 +3058,45 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221607268570405",
-      "sprint": "12월 3주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
+    },
+    {
+      "name": "[확인요청] 경정비 참여 신청 랜딩 페이지 수정 요청",
+      "owner": "Harry",
+      "created": "2026. 12. 21",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221678868409845",
+      "sprint": "12월 4주차 스프린트"
+    },
+    {
+      "name": "[기획] 점검 스케줄과 교체 스케줄 분리하기",
+      "owner": "Dacia",
+      "created": "2026. 12. 21",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221684544030796",
+      "sprint": "12월 4주차 스프린트"
     }
   ]
 }
