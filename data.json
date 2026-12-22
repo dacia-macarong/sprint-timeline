@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 17:42 KST",
+  "updated": "2026-12-23 01:36 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2152,7 +2152,7 @@
       "name": "[기획] 자비스 개선 - 차량 관리 유저 퍼널",
       "owner": "Kyle",
       "created": "2026. 12. 4",
-      "planning": "",
+      "planning": "2026. 12. 22",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -2695,7 +2695,7 @@
       "dev_complete": "2026. 12. 22",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 22",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221446379539654",
       "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
@@ -2817,7 +2817,7 @@
       "name": "[회고] 앰배서더 프로젝트",
       "owner": "Harry",
       "created": "2026. 12. 15",
-      "planning": "",
+      "planning": "2026. 12. 22",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -3052,8 +3052,8 @@
       "dev_review_end": "",
       "guide_start": "2026. 12. 22",
       "guide": "2026. 12. 22",
-      "dev_start": "",
-      "dev_complete": "",
+      "dev_start": "2026. 12. 22",
+      "dev_complete": "2026. 12. 22",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
@@ -3303,8 +3303,27 @@
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 22",
       "link": "https://app.asana.com/1/1118180141018033/project/1210539037272294/task/1221741356119879",
+      "sprint": "12월 4주차 스프린트"
+    },
+    {
+      "name": "[논의/인수인계] 애니카랜드 명학점 - 엔진오일 입점",
+      "owner": "Harry",
+      "created": "2026. 12. 22",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221737429384215",
       "sprint": "12월 4주차 스프린트"
     }
   ]
