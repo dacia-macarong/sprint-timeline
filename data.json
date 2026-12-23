@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 11:04 KST",
+  "updated": "2026-12-23 18:46 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2295,7 +2295,7 @@
       "dev_start": "2026. 12. 18",
       "dev_complete": "2026. 12. 21",
       "qa_start": "2026. 12. 21",
-      "qa_complete": "",
+      "qa_complete": "2026. 12. 23",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044103532",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
@@ -2844,8 +2844,8 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 22",
-      "dev_complete": "",
-      "qa_start": "",
+      "dev_complete": "2026. 12. 23",
+      "qa_start": "2026. 12. 23",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221469044780298",
@@ -2866,7 +2866,7 @@
       "dev_complete": "2026. 12. 16",
       "qa_start": "2026. 12. 17",
       "qa_complete": "2026. 12. 17",
-      "done": "",
+      "done": "2026. 12. 23",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221512316850458",
       "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
@@ -2885,7 +2885,7 @@
       "dev_complete": "2026. 12. 15",
       "qa_start": "2026. 12. 16",
       "qa_complete": "2026. 12. 17",
-      "done": "",
+      "done": "2026. 12. 23",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221512641498313",
       "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
@@ -2904,7 +2904,7 @@
       "dev_complete": "2026. 12. 17",
       "qa_start": "2026. 12. 18",
       "qa_complete": "2026. 12. 18",
-      "done": "",
+      "done": "2026. 12. 23",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221471631600286",
       "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
@@ -2999,7 +2999,7 @@
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 23",
       "link": "https://app.asana.com/1/1118180141018033/project/1210539037272294/task/1221551457827455",
       "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
@@ -3037,7 +3037,7 @@
       "dev_complete": "2026. 12. 18",
       "qa_start": "",
       "qa_complete": "2026. 12. 18",
-      "done": "",
+      "done": "2026. 12. 23",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1221644098003915",
       "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
     },
@@ -3151,7 +3151,7 @@
       "dev_complete": "2026. 12. 16",
       "qa_start": "2026. 12. 18",
       "qa_complete": "2026. 12. 18",
-      "done": "",
+      "done": "2026. 12. 23",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221546876252662",
       "sprint": "12월 4주차 스프린트"
     },
