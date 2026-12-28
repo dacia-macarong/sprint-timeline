@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 05:34 KST",
+  "updated": "2026-12-28 09:51 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2786,7 +2786,7 @@
       "dev_review_end": "",
       "guide_start": "",
       "guide": "",
-      "dev_start": "",
+      "dev_start": "2026. 12. 28",
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
