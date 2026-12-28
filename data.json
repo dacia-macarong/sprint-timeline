@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 16:55 KST",
+  "updated": "2026-12-29 03:52 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -3344,6 +3344,25 @@
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221816249358800",
       "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
+    },
+    {
+      "name": "[App/수정요청] maintenance_report_show이벤트에 파라미터 추가",
+      "owner": "Cecily",
+      "created": "2026. 12. 28",
+      "planning": "2026. 12. 28",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "2026. 12. 28",
+      "dev_complete": "2026. 12. 28",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1221853879665135",
+      "sprint": "12월 5주차 스프린트"
     }
   ]
 }
