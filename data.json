@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 09:51 KST",
+  "updated": "2026-12-28 16:55 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2184,7 +2184,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221151998283298",
-      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 1주차 스프린트, 12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[앱/오류] 마이데이터 주유기록 부분주유 미동작",
@@ -2241,7 +2241,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221215962341629",
-      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[기획] 다음 교체시기km 입력 파트너 설문조사",
@@ -2298,7 +2298,7 @@
       "qa_complete": "2026. 12. 23",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044103532",
-      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[기획] 차량 탑승 푸시 - 주행거리 트래커 사용자 대상 발송 및 반응 확인",
@@ -2393,7 +2393,7 @@
       "qa_complete": "2026. 12. 24",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221222536814682",
-      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[백엔드/개선] 교체 시기 - 정비리포트 점검 결과 Schedule 반영 누락",
@@ -2716,7 +2716,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221446379539661",
-      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[개선] iOS 푸시동의 풀페이지 -> 바텀시트로 변경하기",
@@ -2779,20 +2779,20 @@
       "name": "[개선] 4본미만 타이어 교체시 나머지 타이어 정보받기",
       "owner": "Harry",
       "created": "2026. 12. 15",
-      "planning": "",
+      "planning": "2026. 12. 28",
       "design_start": "2026. 12. 22",
       "design_draft": "2026. 12. 23",
       "dev_review_start": "",
       "dev_review_end": "",
-      "guide_start": "",
-      "guide": "",
+      "guide_start": "2026. 12. 28",
+      "guide": "2026. 12. 28",
       "dev_start": "2026. 12. 28",
       "dev_complete": "",
       "qa_start": "",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221471651208789",
-      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[정리] 인증정비소 정리",
@@ -2811,7 +2811,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221119756242094",
-      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[회고] 앰배서더 프로젝트",
@@ -2846,10 +2846,10 @@
       "dev_start": "2026. 12. 22",
       "dev_complete": "2026. 12. 23",
       "qa_start": "2026. 12. 23",
-      "qa_complete": "",
-      "done": "",
+      "qa_complete": "2026. 12. 28",
+      "done": "2026. 12. 28",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221469044780298",
-      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[개선/Android]  브레이크 패드 잔량 입력 탭 선택 지원 (iOS와 동일하게 탭·스크롤 둘 다)",
@@ -3054,30 +3054,30 @@
       "guide": "2026. 12. 22",
       "dev_start": "2026. 12. 22",
       "dev_complete": "2026. 12. 22",
-      "qa_start": "",
+      "qa_start": "2026. 12. 28",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221607268570405",
-      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트"
+      "sprint": "12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[확인요청] 경정비 참여 신청 랜딩 페이지 수정 요청",
       "owner": "Harry",
       "created": "2026. 12. 21",
-      "planning": "",
+      "planning": "2026. 12. 28",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
       "dev_review_end": "",
       "guide_start": "",
       "guide": "",
-      "dev_start": "",
-      "dev_complete": "",
+      "dev_start": "2026. 12. 28",
+      "dev_complete": "2026. 12. 28",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 28",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221678868409845",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[기획] 점검 스케줄과 교체 스케줄 분리하기",
@@ -3096,13 +3096,13 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221684544030796",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[개선] 주유 기록 입력 - 자동 계산 On/Off 선택 기능 (앱 리뷰)",
       "owner": "Ken",
       "created": "2026. 12. 21",
-      "planning": "",
+      "planning": "2026. 12. 28",
       "design_start": "2026. 12. 22",
       "design_draft": "",
       "dev_review_start": "",
@@ -3111,17 +3111,17 @@
       "guide": "",
       "dev_start": "2026. 12. 22",
       "dev_complete": "2026. 12. 24",
-      "qa_start": "",
-      "qa_complete": "",
+      "qa_start": "2026. 12. 28",
+      "qa_complete": "2026. 12. 28",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1208854513096328/task/1221684893007246",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[기획] 마이데이터 신규 연동 확대를 위한 초기 유입 및 설정 시작 전환 개선",
       "owner": "Jey",
       "created": "2026. 12. 21",
-      "planning": "",
+      "planning": "2026. 12. 28",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -3134,7 +3134,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221688930535069",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[마이클앱/개선] 홈팝업 큐 우선순위 조정 - ThirdPartyConsent 하향",
@@ -3172,7 +3172,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221738314679518",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[기획] 마이데이터 기록 통합",
@@ -3191,13 +3191,13 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221738384238165",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[마이클] 내 차 점검 결과 화면 — 확인 시점 지난 항목 넛지 + 무료 서비스 연결 테스트",
       "owner": "Cecily",
       "created": "2026. 12. 22",
-      "planning": "",
+      "planning": "2026. 12. 28",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -3205,18 +3205,18 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 23",
-      "dev_complete": "",
-      "qa_start": "",
+      "dev_complete": "2026. 12. 28",
+      "qa_start": "2026. 12. 28",
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221737190730270",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[개선] 데이터 연동 가이드 리뉴얼 및 온보딩 푸시 문구 개선",
       "owner": "Jey",
       "created": "2026. 12. 16",
-      "planning": "",
+      "planning": "2026. 12. 28",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -3229,7 +3229,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221548708458594",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[운영] 파트너스 - 사장님 의견함 우선순위 정리",
@@ -3248,7 +3248,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221739527396960",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[기획] 테슬라 API 연동 리서치",
@@ -3267,7 +3267,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1212657049031440/task/1221641896701791",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "파트너스 패드 취소 사유 「교체시기 미달」 없어짐",
@@ -3281,12 +3281,12 @@
       "guide_start": "",
       "guide": "",
       "dev_start": "2026. 12. 22",
-      "dev_complete": "",
-      "qa_start": "",
-      "qa_complete": "",
+      "dev_complete": "2026. 12. 28",
+      "qa_start": "2026. 12. 28",
+      "qa_complete": "2026. 12. 28",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221738638742664",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[WEB/개선] 마이클 - 정비소 찾기 목록 렌더 후 위치 권한 요청 복구 (WEB-7057 후속)",
@@ -3311,7 +3311,7 @@
       "name": "[논의/인수인계] 애니카랜드 명학점 - 엔진오일 입점",
       "owner": "Harry",
       "created": "2026. 12. 22",
-      "planning": "",
+      "planning": "2026. 12. 28",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -3324,7 +3324,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221737429384215",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
     {
       "name": "[개선] 정비예약탭 「5분 거리 예약되는 정비소」 영역 제거",
@@ -3343,7 +3343,7 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221816249358800",
-      "sprint": "12월 4주차 스프린트"
+      "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     }
   ]
 }
