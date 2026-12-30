@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 09:20 KST",
+  "updated": "2026-12-30 16:47 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -2296,7 +2296,7 @@
       "dev_complete": "2026. 12. 21",
       "qa_start": "2026. 12. 21",
       "qa_complete": "2026. 12. 23",
-      "done": "",
+      "done": "2026. 12. 30",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221213044103532",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
@@ -2391,7 +2391,7 @@
       "dev_complete": "2026. 12. 11",
       "qa_start": "2026. 12. 22",
       "qa_complete": "2026. 12. 24",
-      "done": "",
+      "done": "2026. 12. 30",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221222536814682",
       "sprint": "12월 2주차 스프린트, 12월 3주차 스프린트, 12월 4주차 스프린트, 12월 5주차 스프린트"
     },
@@ -3113,7 +3113,7 @@
       "dev_complete": "2026. 12. 24",
       "qa_start": "2026. 12. 28",
       "qa_complete": "2026. 12. 28",
-      "done": "",
+      "done": "2026. 12. 30",
       "link": "https://app.asana.com/1/1118180141018033/project/1208854513096328/task/1221684893007246",
       "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
     },
@@ -3359,7 +3359,7 @@
       "dev_start": "2026. 12. 28",
       "dev_complete": "2026. 12. 28",
       "qa_start": "",
-      "qa_complete": "",
+      "qa_complete": "2026. 12. 30",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1199570530255786/task/1221853879665135",
       "sprint": "12월 5주차 스프린트"
@@ -3368,7 +3368,7 @@
       "name": "[개선/파트너스] 정비리포트·내차점검 작성 화면 - 잔량 입력 구역에서 화면이 옆으로 넘어가지 않게 범위 확대",
       "owner": "Cecily",
       "created": "2026. 12. 29",
-      "planning": "",
+      "planning": "2026. 12. 30",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -3400,6 +3400,44 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221740034573732",
+      "sprint": "12월 5주차 스프린트"
+    },
+    {
+      "name": "[운영] 무료서비스 국산차 전체 대상 a/b테스트",
+      "owner": "Cecily",
+      "created": "2026. 12. 30",
+      "planning": "2026. 12. 30",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221891818531609",
+      "sprint": "12월 5주차 스프린트"
+    },
+    {
+      "name": "[기획] 파트너스 라이브 업데이트 도입",
+      "owner": "Cecily",
+      "created": "2026. 12. 30",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221891818531631",
       "sprint": "12월 5주차 스프린트"
     }
   ]
