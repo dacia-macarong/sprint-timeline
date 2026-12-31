@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 11:28 KST",
+  "updated": "2026-12-31 19:30 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -3330,7 +3330,7 @@
       "name": "[개선] 정비예약탭 「5분 거리 예약되는 정비소」 영역 제거",
       "owner": "Ken",
       "created": "2026. 12. 24",
-      "planning": "",
+      "planning": "2026. 12. 31",
       "design_start": "",
       "design_draft": "",
       "dev_review_start": "",
@@ -3377,8 +3377,8 @@
       "guide": "",
       "dev_start": "2026. 12. 29",
       "dev_complete": "2026. 12. 29",
-      "qa_start": "",
-      "qa_complete": "",
+      "qa_start": "2026. 12. 31",
+      "qa_complete": "2026. 12. 31",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221891044328089",
       "sprint": "12월 5주차 스프린트"
