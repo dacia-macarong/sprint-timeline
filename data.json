@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 06:58 KST",
+  "updated": "2026-12-31 11:28 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -3340,7 +3340,7 @@
       "dev_start": "2026. 12. 29",
       "dev_complete": "2026. 12. 29",
       "qa_start": "",
-      "qa_complete": "",
+      "qa_complete": "2026. 12. 31",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221816249358800",
       "sprint": "12월 4주차 스프린트, 12월 5주차 스프린트"
@@ -3398,7 +3398,7 @@
       "dev_complete": "2026. 12. 24",
       "qa_start": "",
       "qa_complete": "",
-      "done": "",
+      "done": "2026. 12. 31",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221740034573732",
       "sprint": "12월 5주차 스프린트"
     },
@@ -3438,6 +3438,25 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221891818531631",
+      "sprint": "12월 5주차 스프린트"
+    },
+    {
+      "name": "[개선] 교체필요 쿠폰 타이어 제거, 가격 변경",
+      "owner": "Cecily",
+      "created": "2026. 12. 31",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221916860524955",
       "sprint": "12월 5주차 스프린트"
     }
   ]
