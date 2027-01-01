@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 17:00 KST",
+  "updated": "2027-01-02 02:15 KST",
   "tasks": [
     {
       "name": "동적정보 T2 (내차정보)",
@@ -3457,6 +3457,25 @@
       "qa_complete": "",
       "done": "",
       "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221916860524955",
+      "sprint": "12월 5주차 스프린트"
+    },
+    {
+      "name": "[개선] 세차 라인업 확대 POC - 브릿지 노출 제거",
+      "owner": "Jey",
+      "created": "2027. 1. 2",
+      "planning": "",
+      "design_start": "",
+      "design_draft": "",
+      "dev_review_start": "",
+      "dev_review_end": "",
+      "guide_start": "",
+      "guide": "",
+      "dev_start": "",
+      "dev_complete": "",
+      "qa_start": "",
+      "qa_complete": "",
+      "done": "",
+      "link": "https://app.asana.com/1/1118180141018033/project/1213968584562495/task/1221946525934750",
       "sprint": "12월 5주차 스프린트"
     }
   ]
